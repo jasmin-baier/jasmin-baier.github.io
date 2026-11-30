@@ -1,0 +1,11 @@
+---
+title: "Predicting Survey Responses with Question and Answer Embeddings"
+subtitle: "Poster · NeurIPS 2026 Competition Track (SimulacraBench)"
+author: "with Harshali Ranjan"
+description: "Predicting how survey respondents would answer unseen questions, by combining a per-survey transformer with frozen embeddings of question and answer wording.<br><a href='https://github.com/gia0x/simulacrabench-mass-n06'>Code</a>"
+categories: ["Prediction & Simulation", "Development"]
+---
+
+[Code](https://github.com/gia0x/simulacrabench-mass-n06)
+
+Survey questions often reuse the same answer scales even when they ask about very different subjects. We exploit that structure to predict how respondents would answer questions we never observe them answering, using only their recorded background characteristics. For each survey we fit a small transformer from scratch on the respondents whose answers are visible: every answer option carries its own prediction weights, plus a shared term built from fixed embeddings of the published question and answer wording, computed once with a frozen MiniLM encoder. The model assigns a probability to every allowed outcome, including a separate outcome for questions skipped through survey routing. Across three surveys run by UNICEF, the World Bank and UNHCR, our final submission scored 0.45 on the competition's Grand Prize metric.
