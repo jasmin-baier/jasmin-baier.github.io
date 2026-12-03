@@ -1,6 +1,6 @@
 ---
-title: "Complementarities between AI- and Human Career Guidance in Kenyan Youth: Information, Recommendation, and Persuasion"
-subtitle: "Work in progress · collecting baseline data (Kenya)"
+title: "AI, Human, and Hybrid Career Guidance in Kenya: Does Advice Inform or Activate?"
+subtitle: "Accepted · Journal of Development Economics (pre-results review)"
 description: "An RCT in Kenya testing whether AI can extend career guidance, and whether it works by informing or persuading jobseekers."
 categories: ["AI & Labor Markets", "Behavioral Economics", "Field Experiments", "Development"]
 ---
