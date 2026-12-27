@@ -1,5 +1,5 @@
 ---
-title: "From Pilots to Prompts: Validating LLM In-Silico Policy Impact Predictions Against Statistical Baselines in Low-Resource Contexts"
+title: "Can Language Models Substitute for Local Data? Machine-Augmented Social Science in a 63-Country Climate Experiment"
 subtitle: "Working paper"
 author: "with Jose-Ramon Enriquez & Sharif Kazemi"
 description: "Benchmarking large language models against statistical baselines as predictors of human survey-experiment responses."
